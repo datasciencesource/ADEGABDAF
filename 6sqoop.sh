@@ -70,13 +70,3 @@ sudo chmod +x /usr/local/bin/sqoop
 # 7. Verify
 ls /usr/local/sqoop/lib | grep -E "commons-lang|mysql-connector"
 sqoop version
-
-# 8. Test the connection to dbtest (from 4mysql.sh)
-sqoop list-tables \
-  --connect jdbc:mysql://localhost:3306/dbtest \
-  --username usertest --password Admin1111 \
-  --driver com.mysql.cj.jdbc.Driver
-
-echo ""
-echo "Sqoop installation completed."
-echo "You do NOT need to run source ~/.bashrc."
